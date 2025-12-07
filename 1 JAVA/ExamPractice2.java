@@ -8,7 +8,11 @@ public class ExamPractice2 {
         System.out.print("Enter the num: ");
         int num = input.nextInt();
 
-        String status = (num >= 18) ? "Adult" : "Minor";
+
+        String status = (num >= 18) ? "Adult"  : "Minor"; 
+        
+        //? means “if the condition is true, choose this value.”
+       //: means “otherwise, choose that value.”
 
         System.out.println("Status: " + status);
     }
