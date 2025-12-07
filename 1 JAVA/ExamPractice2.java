@@ -1,29 +1,19 @@
-import java.util.Scanner;
+  import java.util.Scanner;
+
 public class ExamPractice2 {
-public static void main(String[] args){
-  
-    Scanner input = new Scanner (System.in);
+    public static void main(String[] args) {
 
-System.out.print("Enter the grade: "); 
-int grade= input.nextInt();
+        Scanner input = new Scanner(System.in);
 
+        System.out.print("Enter the num: ");
+        int num = input.nextInt();
 
-if (grade > 90){
-   System.out.println("A");
+        String status = (num >= 18) ? "Adult" : "Minor";
 
-}else  if (grade >80){
-    System.out.println("B");
-
-} else if (grade > 70){
-     System.out.println("C");
-
-} else {
-     System.out.println("F");
-
+        System.out.println("Status: " + status);
+    }
 }
-   
-}
+
+
     
 
-    
-}
