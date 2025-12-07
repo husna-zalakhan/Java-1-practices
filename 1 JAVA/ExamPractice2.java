@@ -9,7 +9,7 @@ public class ExamPractice2 {
         //int num = input.nextInt();
 
 
-        //String status = (num >= 18) ? "Adult"  : "Minor9"; 
+        //String status = (num >= 18) ? "Adult"  : "Minor"; 
         
         //? means “if the condition is true, choose this value.”
        //: means “otherwise, choose that value.”
