@@ -10,7 +10,7 @@ public class IfStatement {
         int age= input.nextInt();
 
         System.out.print("Are you a member? (1 for Yes, 0 for No): ");
-        int isMember= input.nextInt();
+        int isMember= input.nextInt();  
 
         double discount=0;
         

@@ -5,8 +5,10 @@ public class ArrayPractice {
 
         //int [] MyGroup;
         //MyGroup= new int[10];
-        int[] array = {1, 2, 3, 5};
-        System.out.println(Arrays.toString(array));
+        int[] array = {1, 2, 3, 4};
+
+        for ( int i = 0; i <array.length; i++)
+        System.out.println(array[i]+" ");
 
         
 
